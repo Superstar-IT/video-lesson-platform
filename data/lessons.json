@@ -1,0 +1,99 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to React",
+    "description": "Learn the fundamentals of React, including components, props, and state management.",
+    "duration": 45,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["react", "javascript", "frontend", "beginner"]
+  },
+  {
+    "id": 2,
+    "title": "Advanced TypeScript Patterns",
+    "description": "Deep dive into advanced TypeScript features like generics, decorators, and utility types.",
+    "duration": 60,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["typescript", "programming", "advanced"]
+  },
+  {
+    "id": 3,
+    "title": "Node.js Backend Development",
+    "description": "Build scalable backend applications using Node.js, Express, and RESTful API design.",
+    "duration": 90,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["nodejs", "backend", "api", "javascript"]
+  },
+  {
+    "id": 4,
+    "title": "Database Design Fundamentals",
+    "description": "Learn how to design efficient database schemas, normalize data, and write optimized queries.",
+    "duration": 75,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["database", "sql", "backend", "beginner"]
+  },
+  {
+    "id": 5,
+    "title": "CSS Grid and Flexbox Mastery",
+    "description": "Master modern CSS layout techniques with Grid and Flexbox for responsive designs.",
+    "duration": 50,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["css", "frontend", "design", "beginner"]
+  },
+  {
+    "id": 6,
+    "title": "Docker and Containerization",
+    "description": "Understand containerization concepts and deploy applications using Docker.",
+    "duration": 65,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["docker", "devops", "deployment", "intermediate"]
+  },
+  {
+    "id": 7,
+    "title": "GraphQL API Development",
+    "description": "Build flexible APIs with GraphQL, including queries, mutations, and subscriptions.",
+    "duration": 80,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["graphql", "api", "backend", "intermediate"]
+  },
+  {
+    "id": 8,
+    "title": "React Hooks Deep Dive",
+    "description": "Explore React Hooks including useState, useEffect, useContext, and custom hooks.",
+    "duration": 55,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["react", "javascript", "frontend", "intermediate"]
+  },
+  {
+    "id": 9,
+    "title": "Authentication and Security",
+    "description": "Implement secure authentication systems with JWT, OAuth, and best security practices.",
+    "duration": 70,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["security", "authentication", "backend", "advanced"]
+  },
+  {
+    "id": 10,
+    "title": "Next.js Full Stack Development",
+    "description": "Build full-stack applications with Next.js, including API routes, SSR, and SSG.",
+    "duration": 85,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["nextjs", "react", "fullstack", "intermediate"]
+  },
+  {
+    "id": 11,
+    "title": "Testing with Jest and React Testing Library",
+    "description": "Write comprehensive tests for React applications using Jest and React Testing Library.",
+    "duration": 60,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["testing", "react", "javascript", "intermediate"]
+  },
+  {
+    "id": 12,
+    "title": "Microservices Architecture",
+    "description": "Design and implement microservices architecture for scalable applications.",
+    "duration": 95,
+    "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+    "tags": ["architecture", "backend", "advanced", "devops"]
+  }
+]
+
